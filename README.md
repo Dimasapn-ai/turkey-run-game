@@ -1,8 +1,8 @@
 # Gobble Run — Escape to the Woods
 
-![make.fun bounty](https://make.fun/badge/turkey-run-game-01.svg)
-![rank](https://make.fun/badge/turkey-run-game-01/Dimasapn-ai/turkey-run-game/rank.svg)
-![reward](https://make.fun/badge/turkey-run-game-01/Dimasapn-ai/turkey-run-game/reward.svg)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Dimasapn-ai/turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Dimasapn-ai/turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 An original turkey escape game for the make.fun **turkey-run-game-01** bounty.
 
